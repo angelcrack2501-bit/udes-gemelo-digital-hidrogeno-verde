@@ -118,6 +118,7 @@ test.describe("Recorrido de demostración HYDRO-TWIN UDES", () => {
   });
 
   test("6 · misión M-01 completa con 100/100 usando respuestas leídas de la interfaz", async ({ page }) => {
+    test.slow(); // el recorrido más largo de la demo; en equipos lentos supera los 90 s
     await openApp(page);
     const panel = page.getByTestId("training-panel");
     const next = page.getByTestId("mission-next");
